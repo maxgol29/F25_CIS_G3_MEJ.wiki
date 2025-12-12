@@ -19,7 +19,7 @@
 - [Business Income](Businesses#get-apibusinessesbusinessbusiness_idincome)
 
 ## Items
-- [Get Items](Items#get-apiitems)
+- [Get Items](Items#get-api-items)
 - [Create Item](Items#post-apibusinessbusiness_iditems)
 - [Update Item](Items#put-apibusinessbusiness_iditemsitem_id)
 - [Delete Item](Items#delete-apibusinessbusiness_iditemsitem_id)
