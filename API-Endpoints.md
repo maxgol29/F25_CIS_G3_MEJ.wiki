@@ -1,9 +1,5 @@
 # Authentication
 
-## Authentication
-- [[Login|Authentication#post-api-auth-login]]
-- [[Signup|Authentication#post-api-auth-signup]]
-
 <a id="post-api-auth-signup"></a>
 
 ## POST /api/auth/signup
@@ -73,6 +69,7 @@ curl -X POST http://localhost:5000/api/auth/signup \
 ```
 ---
 
+<a id="post-api-auth-login"></a>
 ## POST /api/auth/login
 
 <h2 align="center">Description</h2>
