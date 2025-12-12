@@ -16,6 +16,7 @@ Requires a valid JWT access token.
 curl -X GET http://localhost:5000/api/auth/users/1001 \
   -H "Content-Type: application/json" \
   -H "Authorization: Bearer <ACCESS_TOKEN>"
+```
 
 ### Response - 200 OK
 
