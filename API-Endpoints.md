@@ -4,6 +4,7 @@
 - [[Login|Authentication#post-api-auth-login]]
 - [[Signup|Authentication#post-api-auth-signup]]
 
+<a id="post-api-auth-signup"></a>
 
 ## POST /api/auth/signup
 
