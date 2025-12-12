@@ -28,7 +28,7 @@
 ## Orders
 - [[Create Order|Orders#post-api-orders-create]]
 - [[Order By ID|Orders#get-api-orders-order_id]]
-- [[User Orders|Orders#get-api-orders-user-user_id]
+- [[User Orders|Orders#get-api-orders-user-user_id]]
 - [[Business Orders|Orders#get-api-orders-business-business_id]]
 - [[Update Status|Orders#put-api-orders-order_id-status]]
 - [[QR Code|Orders#gget-api-orders-order_id-qr-code]]
