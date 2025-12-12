@@ -3,8 +3,8 @@
 - [Overview](API-Overview)
 
 ## Authentication
-- [Signup](Authentication#post-apiauthsignup)
-- [Login](Authentication#post-apiauthlogin)
+- [[Signup|Authentication#post-api-auth-signup]]
+- [[Login|Authentication#post-api-auth-login]]
 
 
 ## Businesses
