@@ -8,6 +8,7 @@
 
 ## User
 - [[User Details|User#get-api-auth-users-user_id]]
+- [[User Request|User#post-api-users-user_id-request]]
 
 
 
