@@ -10,36 +10,37 @@
 - [[User Details|User#get-api-auth-users-user_id]]
 - [[User Request|User#post-api-users-user_id-request]]
 
-
-
 ## Businesses
-- [Get All Businesses](Businesses#get-apibusinessesget-all)
-- [Get Business By ID](Businesses#get-apibusinessesbusiness_id)
-- [Business Items](Businesses#get-apibusinessesbusinessbusiness_iditems)
-- [Business Income](Businesses#get-apibusinessesbusinessbusiness_idincome)
+- [[Save Businesses|Businesses#post-api-businesses-save-from-places]]
+- [[All Businesses|Businesses#get-api-businesses-get-all]]
+- [[Business By ID|Businesses#get-api-businesses-business_id]]
+- [[Business Items|Businesses#get-api-businesses-business_id-items]]
+- [[Items Popular|Businesses#get-api-businesses-business-business_id-items-popular]]
+- [[Orders Daily|Businesses#get-api-businesses-business-business_id-orders-daily]]
+- [[Business Income|Businesses#get-api-businesses-business-business_id-income]]
 
 ## Items
-- [Get Items](Items#get-api-items)
-- [Create Item](Items#post-apibusinessbusiness_iditems)
-- [Update Item](Items#put-apibusinessbusiness_iditemsitem_id)
-- [Delete Item](Items#delete-apibusinessbusiness_iditemsitem_id)
-- [Popular Items](Items#get-apibusinessbusiness_iditemspopular)
+- [[Get Items|Items#get-api-items]]
+- [[Create Item|Items#post-api-business-business_id-items]]
+- [[Update Item|Items#put-api-business-business_id-items-item_id]]
+- [[Delete Item|Items#delete-api-business-business_id-items-item_id]]
 
 ## Orders
-- [Create Order](Orders#post-apiorderscreate)
-- [Order By ID](Orders#get-apiordersorder_id)
-- [User Orders](Orders#get-apiordersuseruser_id)
-- [Business Orders](Orders#get-apiordersbusinessbusiness_id)
-- [Update Status](Orders#put-apiordersorder_idstatus)
-- [QR Code](Orders#get-apiordersorder_idqr-code)
+- [[Create Order|Orders#post-api-orders-create]]
+- [[Order By ID|Orders#get-api-orders-order_id]]
+- [[User Orders|Orders#get-api-orders-user-user_id]
+- [[Business Orders|Orders#get-api-orders-business-business_id]]
+- [[Update Status|Orders#put-api-orders-order_id-status]]
+- [[QR Code|Orders#gget-api-orders-order_id-qr-code]]
 
 ## Promotions
-- [Create Promo](Promos#post-apipromocreate)
-- [Promo Types](Promos#get-apipromotypes)
-- [Business Promos](Promos#get-apipromobusinessbusiness_id)
-- [Promo Usage](Promos#get-apipromopromo_idbusinessbusiness_idusage)
-- [Validate Promo](Promos#post-apipromovalidate)
-- [User Savings](Promos#get-apipromousersuser_idsavings)
+- [[Create Promo|Promos#post-api-promo-create]]
+- [[Promo Types|Promos#get-api-promo-types]]
+- [[Business Promos|Promos#get-api-promo-business-business_id]]
+- [[Promo Usage|Promos#get-api-promo-promo_id-business-business_id-usage]]
+- [[Promo Usage All|Promos#get-api-promo-business-business_id-promos-usage]]
+- [[Validate Promo|Promos#post-api-promo-validate]]
+- [[User Savings|Promos#post-api-promo-validate]]
 
 ## Google Places
-- [Nearby Search](Places#post-apiplacesnearby-search)
+- [[Nearby Search|Places#post-api-places-nearby-search]]
