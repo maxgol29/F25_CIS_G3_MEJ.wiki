@@ -6,6 +6,11 @@
 - [[Signup|Authentication#post-api-auth-signup]]
 - [[Login|Authentication#post-api-auth-login]]
 
+## User
+
+-[User details|Authentication#get-auth-users-id]]
+
+
 
 ## Businesses
 - [Get All Businesses](Businesses#get-apibusinessesget-all)
