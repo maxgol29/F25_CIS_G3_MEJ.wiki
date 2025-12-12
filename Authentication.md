@@ -1,5 +1,3 @@
-# Authentication
-
 <a id="post-api-auth-signup"></a>
 
 ## POST /api/auth/signup
