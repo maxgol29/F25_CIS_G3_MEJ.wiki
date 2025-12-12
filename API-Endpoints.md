@@ -1,8 +1,8 @@
 # Authentication
 
 
-- [Login](Auth#post-apiauthlogin)
-- [Signup](Auth#post-apiauthsignup)
+- [Login](API Endpoints#post-apiauthlogin)
+- [Signup](API Endpoints#post-apiauthsignup)
 
 
 ## POST /api/auth/signup
