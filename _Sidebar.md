@@ -7,7 +7,7 @@
 - [[Login|Authentication#post-api-auth-login]]
 
 ## User
-- [[User|Authentication#get-api-auth-users-user_id]]
+- [[User Details|User#get-api-auth-users-user_id]]
 
 
 
