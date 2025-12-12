@@ -8,7 +8,7 @@
 
 ## User
 
-- [[User details|Authentication#get-auth-users-id]]
+- [[User details|Authentication#get-api-auth-users-user_id]]
 
 
 
