@@ -3,8 +3,9 @@
 - [Overview](API-Overview)
 
 ## Authentication
-- [Login](Auth#post-apiauthlogin)
 - [Signup](Auth#post-apiauthsignup)
+- [Login](Auth#post-apiauthlogin)
+
 
 ## Businesses
 - [Get All Businesses](Businesses#get-apibusinessesget-all)
