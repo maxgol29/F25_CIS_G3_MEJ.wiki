@@ -44,3 +44,7 @@
 
 ## Google Places
 - [[Nearby Search|Places#post-api-places-nearby-search]]
+
+## Charts
+
+
