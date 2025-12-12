@@ -1,6 +1,6 @@
 
 <h2 align="center">Footer</h2>
-
+---
 ### Project Information
 **Project Name:** LocalPromo  
 **Repository:** https://github.com/maxgol29/F25_CIS_G3_MEJ  
