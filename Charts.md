@@ -1,4 +1,4 @@
-
+<a id="charts"></a>
 <h2 align="center">Business Architecture</h2>
 
 <div align="center">
