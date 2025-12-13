@@ -47,4 +47,4 @@
 
 ## Charts
 
-
+- [[Charts|Charts#charts]]
