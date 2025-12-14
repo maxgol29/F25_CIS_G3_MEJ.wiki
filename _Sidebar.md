@@ -1,7 +1,5 @@
 ## API Documentation
 
-- [Overview](API-Overview)
-
 ## Authentication
 - [[Signup|Authentication#post-api-auth-signup]]
 - [[Login|Authentication#post-api-auth-login]]
